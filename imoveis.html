@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Propriedades exclusivas e imóveis de alto padrão - Monteiro Prime Estates.">
+    <title>Imóveis | Monteiro Prime Estates</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light-nav">
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-text">Monteiro<span>.</span></a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="imoveis.html" class="nav-link active">Imóveis</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                    <li><a href="servicos.html" class="nav-link">Serviços</a></li>
+                    <li><a href="captacao.html" class="nav-link">Venda seu Imóvel</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contato.html" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');">
+        <div class="page-header-content reveal">
+            <h1 class="page-title">Nosso Portfólio</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <span style="color: white;">Imóveis</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section class="section">
+        <div class="container">
+            
+            <!-- Filters -->
+            <div class="filters-section reveal">
+                <form class="filters-form">
+                    <div class="filter-group">
+                        <label for="filter-search">Buscar</label>
+                        <input type="text" id="filter-search" placeholder="Nome ou localização...">
+                    </div>
+                    <div class="filter-group">
+                        <label for="filter-tipo">Tipo de Imóvel</label>
+                        <select id="filter-tipo">
+                            <option value="">Todos os Tipos</option>
+                            <option value="mansao">Mansão</option>
+                            <option value="cobertura">Cobertura</option>
+                            <option value="apartamento">Apartamento de Luxo</option>
+                            <option value="fazenda">Fazenda/Haras</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filter-preco">Faixa de Preço</label>
+                        <select id="filter-preco">
+                            <option value="">Qualquer Valor</option>
+                            <option value="5-10">R$ 5M - R$ 10M</option>
+                            <option value="10-20">R$ 10M - R$ 20M</option>
+                            <option value="20+">Acima de R$ 20M</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>&nbsp;</label>
+                        <button type="button" class="btn btn-primary" style="width: 100%;">Filtrar</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Grid -->
+            <div class="properties-grid" id="properties-grid">
+                
+                <!-- Property 1 -->
+                <div class="property-card reveal" data-type="mansao">
+                    <div class="property-badge">Lançamento</div>
+                    <div class="property-img">
+                        <a href="detalhe-imovel.html"><img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80" alt="Mansão Contemporânea"></a>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">R$ 18.500.000</div>
+                        <h3 class="property-title"><a href="detalhe-imovel.html">Mansão Contemporânea</a></h3>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Alphaville, SP</p>
+                        <div class="property-features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 5 Suítes</div>
+                            <div class="feature"><i class="fa-solid fa-ruler-combined"></i> 950m²</div>
+                        </div>
+                        <a href="detalhe-imovel.html" class="btn btn-outline-dark" style="width: 100%; text-align: center;">Ver Detalhes</a>
+                    </div>
+                </div>
+
+                <!-- Property 2 -->
+                <div class="property-card reveal" data-type="cobertura">
+                    <div class="property-img">
+                        <a href="detalhe-imovel.html"><img src="https://images.unsplash.com/photo-1600607688969-a5bfcd64bd0b?auto=format&fit=crop&w=800&q=80" alt="Cobertura Duplex"></a>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">R$ 24.900.000</div>
+                        <h3 class="property-title"><a href="detalhe-imovel.html">Cobertura Duplex 360°</a></h3>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Leblon, RJ</p>
+                        <div class="property-features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 4 Suítes</div>
+                            <div class="feature"><i class="fa-solid fa-ruler-combined"></i> 620m²</div>
+                        </div>
+                        <a href="detalhe-imovel.html" class="btn btn-outline-dark" style="width: 100%; text-align: center;">Ver Detalhes</a>
+                    </div>
+                </div>
+
+                <!-- Property 3 -->
+                <div class="property-card reveal" data-type="mansao">
+                    <div class="property-img">
+                        <a href="detalhe-imovel.html"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Villa Toscana"></a>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">R$ 15.200.000</div>
+                        <h3 class="property-title"><a href="detalhe-imovel.html">Villa Toscana Clássica</a></h3>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Fazenda Boa Vista, SP</p>
+                        <div class="property-features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 6 Suítes</div>
+                            <div class="feature"><i class="fa-solid fa-ruler-combined"></i> 1.200m²</div>
+                        </div>
+                        <a href="detalhe-imovel.html" class="btn btn-outline-dark" style="width: 100%; text-align: center;">Ver Detalhes</a>
+                    </div>
+                </div>
+
+                <!-- Property 4 -->
+                <div class="property-card reveal" data-type="apartamento">
+                    <div class="property-img">
+                        <a href="detalhe-imovel.html"><img src="https://images.unsplash.com/photo-1600566753086-00f18efc2291?auto=format&fit=crop&w=800&q=80" alt="Vista Definitiva"></a>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">R$ 12.800.000</div>
+                        <h3 class="property-title"><a href="detalhe-imovel.html">Apartamento Vista Definitiva</a></h3>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Vila Nova Conceição, SP</p>
+                        <div class="property-features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 4 Suítes</div>
+                            <div class="feature"><i class="fa-solid fa-ruler-combined"></i> 450m²</div>
+                        </div>
+                        <a href="detalhe-imovel.html" class="btn btn-outline-dark" style="width: 100%; text-align: center;">Ver Detalhes</a>
+                    </div>
+                </div>
+
+                <!-- Property 5 -->
+                <div class="property-card reveal" data-type="mansao">
+                    <div class="property-img">
+                        <a href="detalhe-imovel.html"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Casa Suspensa"></a>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">R$ 32.000.000</div>
+                        <h3 class="property-title"><a href="detalhe-imovel.html">Refúgio Contemporâneo</a></h3>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Joá, RJ</p>
+                        <div class="property-features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 6 Suítes</div>
+                            <div class="feature"><i class="fa-solid fa-ruler-combined"></i> 1.500m²</div>
+                        </div>
+                        <a href="detalhe-imovel.html" class="btn btn-outline-dark" style="width: 100%; text-align: center;">Ver Detalhes</a>
+                    </div>
+                </div>
+
+                <!-- Property 6 -->
+                <div class="property-card reveal" data-type="fazenda">
+                    <div class="property-badge">Exclusivo</div>
+                    <div class="property-img">
+                        <a href="detalhe-imovel.html"><img src="https://images.unsplash.com/photo-1598228723793-52759bba23b1?auto=format&fit=crop&w=800&q=80" alt="Haras"></a>
+                    </div>
+                    <div class="property-content">
+                        <div class="property-price">R$ 45.000.000</div>
+                        <h3 class="property-title"><a href="detalhe-imovel.html">Haras & Resort Particular</a></h3>
+                        <p class="property-location"><i class="fa-solid fa-location-dot"></i> Indaiatuba, SP</p>
+                        <div class="property-features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 10 Suítes</div>
+                            <div class="feature"><i class="fa-solid fa-ruler-combined"></i> 12.000m²</div>
+                        </div>
+                        <a href="detalhe-imovel.html" class="btn btn-outline-dark" style="width: 100%; text-align: center;">Ver Detalhes</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center" style="margin-top: 50px;">
+                <button class="btn btn-outline-dark">Carregar Mais Propriedades</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="footer-logo">Monteiro<span>.</span></a>
+                    <p class="footer-desc">A mais exclusiva boutique imobiliária do Brasil, especializada na curadoria, compra, venda e gestão de propriedades de luxo e alto padrão.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Navegação</h4>
+                    <ul class="footer-links">
+                        <li><a href="imoveis.html">Imóveis</a></li>
+                        <li><a href="sobre.html">Sobre a Monteiro</a></li>
+                        <li><a href="servicos.html">Nossos Serviços</a></li>
+                        <li><a href="blog.html">Blog & Insights</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Contato</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Av. Brigadeiro Faria Lima, 3477<br>14º Andar - Itaim Bibi, SP</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+55 (11) 3000-0000</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>concierge@monteiroprime.com</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-desc">Receba as oportunidades mais exclusivas do mercado antes de irem a público.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu e-mail" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                &copy; 2026 Monteiro Prime Estates. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="#" class="floating-wpp" aria-label="Falar no WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
